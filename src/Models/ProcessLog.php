@@ -1,6 +1,6 @@
 <?php
 
-namespace Alejandro\LoggerDb\Models;
+namespace aledaas\LoggerDb\Models;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\Mail;
